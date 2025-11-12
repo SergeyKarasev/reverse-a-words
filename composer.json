@@ -1,0 +1,9 @@
+{
+  "name": "string_to_gnirts/string_to_gnirts",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "require-dev": {
+    "phpunit/phpunit": "^12.4"
+  }
+}
